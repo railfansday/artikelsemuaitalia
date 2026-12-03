@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude ha bucato la crittografia RSA? No, ecco come stanno le cose davvero</title>
+    <meta name="description" content="Sources indicate that il 30 novembre Anthropic ha pubblicato quattro paper di crittografia a reticoli, per 541 pagine complessive e con la formalizzazione ">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemuaitalia/artikel/claude-ha-bucato-la-crittografia-rsa-no-ecco-come-stanno-le-cose--5220.html">
+    <meta property="og:title" content="Claude ha bucato la crittografia RSA? No, ecco come stanno le cose davvero">
+    <meta property="og:description" content="Sources indicate that il 30 novembre Anthropic ha pubblicato quattro paper di crittografia a reticoli, per 541 pagine complessive e con la formalizzazione ">
+    <meta property="og:image" content="https://cdn.tomshw.it/storage/media/2026/12/128040/05-anthropic-crittografia-reticoli.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemuaitalia/artikel/claude-ha-bucato-la-crittografia-rsa-no-ecco-come-stanno-le-cose--5220.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Claude ha bucato la crittografia RSA? No, ecco come stanno le cose davvero", "image": ["https://cdn.tomshw.it/storage/media/2026/12/128040/05-anthropic-crittografia-reticoli.jpg"], "datePublished": "2026-12-02T17:16:00+01:00", "dateModified": "2026-12-03T06:41:20.547127", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemuaitalia/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemuaitalia/artikel/claude-ha-bucato-la-crittografia-rsa-no-ecco-come-stanno-le-cose--5220.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">AI & Tech</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Claude ha bucato la crittografia RSA? No, ecco come stanno le cose davvero</h1>
+        <div class="meta-line">🌐 Source: <strong>Tomshw</strong> &bull; 📅 02 Dec 2026 &bull; ⏱️ 9 min read (1759 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Sources indicate that il 30 novembre Anthropic ha pubblicato quattro paper di crittografia a reticoli, per 541 pagine complessive e con la formalizzazione in Lean.</li><li style='margin-bottom:6px;'>La notizia potrebbe finire qui, se non fosse che nelle ore precedenti alla pubblicazione si è detto di tutto e di più sul fatto che Claude aveva "bucato la crittografia RSA".</li><li style='margin-bottom:6px;'>Sources indicate that circola da un paio di giorni, infatti, la voce che un laboratorio di AI avesse ottenuto un risultato devastante per la sicurezza informatica.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-5220"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-5220"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-5220"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Claude ha bucato la crittografia RSA? No, ecco come stanno le cose davvero" loading="lazy" src="https://cdn.tomshw.it/storage/media/2026/12/128040/05-anthropic-crittografia-reticoli.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-5220">Sources indicate that il 30 novembre Anthropic ha pubblicato quattro paper di crittografia a reticoli, per 541 pagine complessive e con la formalizzazione in Lean. Il principale descrive un algoritmo quantistico che attacca il problema matematico su cui poggiano ML-KEM e ML-DSA, gli standard post-quantistici del NIST. Sul piano teorico il lavoro è ammirevole, ma alcuni crittografi indipendenti del gruppo CIRG lo giudicano impraticabile sui parametri standardizzati, un bel risultato accademico dal limitato impatto sul mondo reale.</p>
+<p>La notizia potrebbe finire qui, se non fosse che nelle ore precedenti alla pubblicazione si è detto di tutto e di più sul fatto che Claude aveva "bucato la crittografia RSA". In un modo o nell'altro, anche questa settimana l'AI ha quasi provocato la fine del mondo, ma poi non era vero.</p>
+<p>Sources indicate that circola da un paio di giorni, infatti, la voce che un laboratorio di AI avesse ottenuto un risultato devastante per la sicurezza informatica. Le indiscrezioni però riguardavano RSA-2048, un bersaglio diverso dai reticoli su cui lavorano i paper. Subito dopo diversi esperti sono intervenuti per tentare di rimettere i buoi dentro al recinto, una missione quasi impossibile, come invertire lo scorrere del tempo.</p>
+<p>Recent findings suggest that intanto Walter Quattrociocchi, ordinario alla Sapienza, ha notato come ci sia uno schema ricorrente. Nel suo post del 2 dicembre scrive che il risultato matematico è interessante, che per i parametri standard servirebbero più risorse degli attacchi già noti, e conclude: "Possiamo continuare a usare il bancomat". Insomma, bel gesto tecnico ma non si è andati a punteggio (e meno male, aggiungerei).</p>
+<p>Industry observers note that il professore usa una parola nata nel suo gruppo di ricerca e non ancora di uso comune, epistemia. Il Vocabolario Treccani, nella sezione Neologismi 2026, la definisce come l'illusione confortevole di conoscenza prodotta dall'interazione con l'AI generativa, in cui la plausibilità di un discorso fluente prende il posto dell'affidabilità dei dati. Inoltre è costruita su episteme con il suffisso dei termini medici come afasia e aritmia, e secondo la scheda di Rizzoli Education nasce proprio dal gruppo di ricerca di Quattrociocchi.</p>
+<p>Sources indicate that in sostanza, abbiamo epistemia quando l'AI crea qualcosa che sembra informazione autorevole e solida, ma in verità è tutto il contrario. Nata per l'AI generativa, qui la parola viene applicata dal professore al modo in cui circola una notizia, un uso esteso rispetto alla definizione. Dunque un'estensione sensata, perché ancora una volta ci si trova davanti a qualcosa di complesso che sembra autorevole, mentre sotto sotto la realtà è del tutto diversa.</p>
+<p>Insomma una voce ben costruita, ripetuta da fonti che sembrano competenti, produce la stessa sensazione di conoscenza. Quella voce può essere quella di un LLM, ma non necessariamente. Per ora noi umani vogliamo ancora andare oltre ai titoli, almeno ogni tanto.</p>
+<p>Ma che cosa dicono i paper, per la parte che si ricava dalla valutazione del CIRG del 30 novembre? La parte tecnica è di altissimo livello, comprensibile a una manciata di persone in tutto il pianeta. Riguarda senz'altro la crittografia e ha un'utilità, per ora in ambito accademico, ma sul mondo reale non sembra avere impatto.</p>
+<p>Sources indicate that possiamo dire che RSA, la crittografia di cui si parlava nelle voci, non c'entra con questi paper, se non in minima parte. Prima o poi la questione si porrà davvero, ma non oggi. Queste ricerche infatti sono incentrate sulla cosiddetta crittografia post-quantistica, cioè sulla ricerca di soluzioni crittografiche che possano resistere ad attacchi portati tramite computer quantistici.</p>
+<p>La crittografia RSA oggi è uno standard globale e appartiene al mondo precedente ai computer quantistici, per così dire. È un'ottima soluzione, ma in uno scenario (ipotetico per ora) dove i criminali hanno accesso a computer quantistici cadrebbe in pochissimo tempo. Per questo si ha così timore del fenomeno harvest now, decrypt later, in cui i criminali informatici rubano dati cifrati oggi inaccessibili che tra qualche anno potrebbero essere leggibili senza fatica.</p>
+<p>It has been revealed that sono quindi nati gli standard post-quantistici come ML-KEM, che si basano su un'altra matematica, i reticoli. Un reticolo è una griglia di punti in moltissime dimensioni, in cui trovare un punto nascosto è difficile anche per un computer quantistico. Per costruirli in modo efficiente si usano polinomi, cioè espressioni matematiche che entrambe le parti sanno calcolare in fretta, e la sicurezza dipende da due numeri: la lunghezza di ciascun polinomio (n) e quanti se ne usano insieme (k).</p>
+<p>According to recent reports, gli standard tengono n fisso a 256 e raggiungono livelli di sicurezza più alti aumentando k. I quattro paper descrivono invece un algoritmo quantistico che, contro certi problemi sui reticoli di modulo, funziona in tempo quasi-polinomiale, comprese alcune varianti di Ring-LWE e Module-LWE. In parole semplici: se questi schemi crescessero in n, la loro sicurezza quantistica salirebbe più lentamente di quanto si credeva, ma ML-KEM e ML-DSA non crescono in quella direzione e il vantaggio non si applica direttamente a loro.</p>
+<p>Contro gli standard del NIST l'attacco richiederebbe molto più calcolo dei migliori attacchi già noti, che sono già fuori portata pratica, e servirebbe un calcolo quantistico su larga scala. Il CIRG definisce questa scala galattica. Insomma, in teoria si può attaccarli, ma in pratica ci vorrebbe un computer così potente che è difficile anche solo immaginarlo.</p>
+<p>According to recent reports, per il resto, Anthropic non riporta miglioramenti per gli attacchi classici ai principali sistemi a reticoli né per quelli quantistici sui reticoli senza struttura, anzi alcuni suoi risultati rafforzano le basi teoriche di questi ultimi. Il quadro, per ora, è quindi rassicurante. Ma il CIRG avverte che è ragionevole aspettarsi che l'attacco venga migliorato presto, e che la domanda aperta è se i miglioramenti futuri ridurranno il costo di rottura degli standard.</p>
+<p id="sec-mid-5220">Andrea Zapparoli Manzoni è direttore di Crowdfense, nel consiglio direttivo del Clusit ed esperto di cybersicurezza, e in un recente post su Facebook definisce senza giri di parole le voci su RSA-2048 una montatura. Il suo ragionamento è solido: se il risultato fosse vero non lo direbbero mai, perché la ricerca andrebbe direttamente all'NSA e verrebbe secretata mentre decifrano venticinque anni di traffico intercettato; e se non fosse vero non lo direbbero comunque, perché l'hype tiene in piedi la bolla.</p>
+<p>Per ora noi umani vogliamo ancora andare oltre ai titoli, almeno ogni tanto.</p>
+<p>Recent findings suggest that un'interpretazione affascinante, che arriva da un esperto del settore. Ma non c'è nemmeno bisogno di sforzare la fantasia: dopo Snowden sappiamo che le agenzie di intelligence spiano tutto e tutti più che volentieri, e che di strumenti segreti ne hanno avuti e ne avranno in abbondanza. Di questi strumenti segreti veniamo a sapere solo di tanto in tanto, per esempio con Wikileaks, e stupisce che se ne sia smesso di parlare in pochissimo tempo.</p>
+<p>In a recent development, nel caso di Anthropic però è tutto pubblico, con la formalizzazione in Lean e i commenti dei crittografi a disposizione di tutti. Se è pubblico, forse è proprio perché le agenzie hanno deciso che si poteva pubblicare. Poi le voci si sono diffuse più in fretta di quanto la comunità ci ha messo per verificare i documenti e capire un po' meglio di cosa si trattasse.</p>
+<p>La seconda parte della breve analisi di Zapparoli riguarda i soldi, e anche qui sono cose che abbiamo sostenuto spesso su Tom's Hardware, per esempio sulla spesa in AI delle aziende. Il livello di investimenti intorno all'AI è di fatto ingiustificabile, non si capisce se e come i laboratori riusciranno mai ad andare in attivo, ci sono investimenti circolari che fanno sembrare di giocare con i soldi del monopoly, e ci sono alcuni dubbi sulla tenuta del sistema.</p>
+<p>Industry observers note that michael Burry, noto per aver previsto la crisi dei mutui del 2008, ha condiviso un rapporto sui rischi del debito legato all'AI e indica come segnale l'aumento degli spread sui Credit Default Swap (CDS) di NVIDIA, Oracle e Meta. Il suggerimento di Zapparoli Manzoni si basa, dunque, sull'osservazione di dettagli che anche Burry ha notato.</p>
+<p>Industry observers note that certo, Anthropic è entrata in borsa di recente e il titolo ANT ha chiuso il 1° dicembre a 110,76 dollari, sopra gli 83 dell'IPO, ma OpenAI, secondo il New York Times, propende per rinviare la quotazione al 2027 e sulle vere ragioni le speculazioni non si contano. L'indice NASDAQ ha avuto qualche sobbalzo, le banche sono diventate timide quando si parla di garantire prestiti in ambito AI, e in generale gli investimenti sembra stiano rallentando. C'entra, almeno un po', il nuovo quadro della politica statunitense, e un po' di più la disponibilità di energia e di hardware per i data center.</p>
+<p>Dunque, non smentire il rumor sulla violazione di RSA ha aiutato a tenere alto l'hype, e così facendo ad alimentare la bolla? Si può solo ipotizzarlo, senza certezza assoluta, ma è un pensiero più che comprensibile. Un dubbio legittimo.</p>
+<p>Il quadro, per ora, è quindi rassicurante.</p>
+<p>According to recent reports, poi sono arrivati i paper accademici veri, con un contenuto molto più sobrio delle voci. C'è forse l'abbozzo di un discorso sulla crittografia post-quantistica, su problemi matematici incomprensibili e sulla possibilità che i sistemi del mondo possano diventare più fragili per colpa dell'AI (e del Quantum Computing).</p>
+<p>According to recent reports, C'è del vero, però per ora basta restare calmi: anzi, non è ancora il momento di comprare i bendaggi. Conviene usare cautela e prepararsi, ed è il motivo per cui esistono ML-KEM e ML-DSA, e il CIRG raccomanda di proseguire la transizione.</p>
+<p>It has been revealed that possiamo ripetere che, come sempre negli ultimi 20 anni, bisogna prendere sul serio il tema della cybersecurity, dotarsi delle migliori soluzioni tecnologiche possibili, formare le persone in modo continuativo e controllare che la formazione sia efficace. Bisogna fare molto, forse troppo, ma senza farsi prendere dal panico.</p>
+<p>It has been revealed that intanto chi usa già agenti AI in azienda ha a disposizione cinque leve per limitarli e un modo di tenerli sotto controllo con un modello piccolo e una sandbox. Anche l'analisi di Tom's spiega perché la sicurezza va testata sul campo.</p>
+<p>It has been revealed that anzi, bisogna stare tranquilli e ricordarsi che i fronti aperti sono anche altri: di recente, per esempio, l'ACN ha lanciato un allarme sugli attacchi resi più veloci dagli agenti autonomi. Insomma ci sono minacce serie già in circolazione, e non ha molto senso mettersi a parlare di ipotesi che, come dice il CIRG, richiederebbero un calcolo di scala galattica. Conviene lasciarle, almeno per ora, nel mondo accademico.</p>
+<p id="sec-end-5220">Aggiungi Tom's Hardware alle tue fonti preferite su Google.</p>
+<p style="margin-top: 25px;">
+<a href="https://www.tomshw.it/business/claude-ha-bucato-la-crittografia-rsa-no-ecco-come-stanno-le-cose-davvero" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="vuoi-la-gazzetta-digitale-senza-costi-aggiuntivi-se-sei-un-abbona-5600.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5600. Vuoi la Gazzetta digitale senza costi aggiuntivi? Se sei un abbonato diretto Dazn la puoi avere: ecco come
+        </a>
+        
+        <a href="siamo-entrati-nella-fabbrica-dellalfa-romeo-tonale-ecco-come-si-c-5241.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5241. Siamo entrati nella fabbrica dell'Alfa Romeo Tonale: ecco come si costruisce un'auto Made in Italy
+        </a>
+        
+        <a href="industry-news-la-mela-luminosa-tornata-sui-macbook-pro-ecco-come--5231.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #5231. Industry News: La mela luminosa è tornata sui MacBook Pro, ecco come spegnerla
+        </a>
+        
+        <a href="btp-cedole-e-prezzi-ecco-come-calcolare-il-rendimento-finale-di-u-4750.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4750. Btp, cedole e prezzi: ecco come calcolare il rendimento finale di un titolo
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
