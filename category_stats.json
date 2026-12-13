@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-12T21:52:38.516283",
-  "total_articles": 1764,
+  "generated_at": "2026-12-13T12:33:53.766375",
+  "total_articles": 1580,
   "by_category": {
-    "General": 1616,
-    "AI & Tech": 77,
-    "EV & Auto": 5,
-    "Gadgets": 22,
-    "Business & Policy": 36,
-    "Hardware & Chips": 8
+    "General": 1446,
+    "AI & Tech": 72,
+    "Gadgets": 23,
+    "Hardware & Chips": 7,
+    "Business & Policy": 27,
+    "EV & Auto": 5
   },
   "top_sources": {
-    "Sky": 291,
-    "Ansa": 175,
-    "Corriere": 174,
-    "Repubblica": 136,
+    "Sky": 259,
+    "Corriere": 163,
+    "Repubblica": 130,
+    "Ansa": 127,
     "Gazzetta": 125,
-    "Ilsole24ore": 91,
-    "Mediaset": 88,
-    "Money": 83,
-    "Rainews": 80,
-    "Quifinanza": 76,
-    "Football-italia": 60,
+    "Ilsole24ore": 87,
+    "Rainews": 79,
+    "Money": 74,
+    "Mediaset": 73,
+    "Quifinanza": 70,
+    "Football-italia": 52,
     "Ilfattoquotidiano": 50,
-    "Tuttosport": 49,
-    "Tomshw": 44,
-    "Punto-informatico": 38
+    "Tuttosport": 41,
+    "Tomshw": 40,
+    "Dissapore": 32
   }
 }
