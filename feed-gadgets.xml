@@ -4,8 +4,14 @@
     <title>Portal Berita - Gadgets</title>
     <link>https://railfansday.github.io/artikelsemuaitalia/</link>
     <description>Curated news feed for Gadgets.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 00:49:45 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 05:15:08 -0000</lastBuildDate>
     
+            <item>
+                <title>Tech Report: Crosetto alla Camera: “La Russia fa guerra ibrida con sabotaggi e omicidi. Colpita anche l'Italia”</title>
+                <link>https://railfansday.github.io/artikelsemuaitalia/artikel/tech-report-crosetto-alla-camera-la-russia-fa-guerra-ibrida-con-s-19912.html</link>
+                <guid>https://railfansday.github.io/artikelsemuaitalia/artikel/tech-report-crosetto-alla-camera-la-russia-fa-guerra-ibrida-con-s-19912.html</guid>
+                <description>Caso Epstein, Trump mette il veto alla legge sulla pubblicazione di nuovi file → Read original article...</description>
+            </item>
             <item>
                 <title>Garmin vuole gestire le notifiche di iPhone come Apple Watch</title>
                 <link>https://railfansday.github.io/artikelsemuaitalia/artikel/garmin-vuole-gestire-le-notifiche-di-iphone-come-apple-watch-19650.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemuaitalia/artikel/gmail-su-iphone-ora-permette-di-fare-chiamate-11-con-meet-19046.html</link>
                 <guid>https://railfansday.github.io/artikelsemuaitalia/artikel/gmail-su-iphone-ora-permette-di-fare-chiamate-11-con-meet-19046.html</guid>
                 <description>Recent findings suggest that google ha attivato le chiamate 1:1 direttamente dentro la scheda Meet di Gmail su iOS. Si può telefonare e rispondere senza uscire dall’app della posta. Per Android bisognerà aspettare l’inizio del prossimo anno, mentre per il web si parla di un “futu...</description>
-            </item>
-            <item>
-                <title>Breaking: Samsung Galaxy Watch 7, al via il rilascio stabile di One UI 9 Watch con Wear OS 7</title>
-                <link>https://railfansday.github.io/artikelsemuaitalia/artikel/breaking-samsung-galaxy-watch-7-al-via-il-rilascio-stabile-di-one-19023.html</link>
-                <guid>https://railfansday.github.io/artikelsemuaitalia/artikel/breaking-samsung-galaxy-watch-7-al-via-il-rilascio-stabile-di-one-19023.html</guid>
-                <description>It has been revealed that A oltre un mese dall’avvio della distribuzione di One UI 9 Watch per la serie Galaxy Watch 8, Samsung ha finalmente iniziato ad aggiornare anche Galaxy Watch 7. Dopo tre mesi di beta testing, lo smartwatch sta ricevendo in questi giorni la versione stabi...</description>
             </item>
 </channel>
 </rss>
